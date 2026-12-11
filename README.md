@@ -74,4 +74,4 @@ LaTeX for typesetting. All computation was done on a personal laptop.
 
 ## Contact
 
-Weihan CAO — The Experimental High School Attached to Beijing Normal University
+Weihan CAO — The Experimental High School Attached to Beijing Normal University, weihancao20100508@outlook.com
