@@ -8,7 +8,7 @@ independently; supervision and data support are stated in the papers.
 
 ## 1. MCL-Net — Localization of PVC Ablation Targets from Multi-Lead ECG
 
-**File:** `MCL-Net_Localization of Ablation Targets....pdf`
+**File:** `MCL-Net_CAO_Weihan_Yau2026.pdf`
 **Field:** Computer science / machine learning, applied to clinical electrophysiology
 **Competition:** S.-T. Yau High School Science Award (Computer Science), 2026
 **Award:** First Prize, National Final; Honorable Mention, Global Final (top ten)
@@ -39,7 +39,7 @@ patient records held under hospital ethics approval.
 
 ## 2. Explicit Modeling of Three-Body Cooperativity in Cyclic Water Trimer
 
-**File:** `Explicit Modeling of Three Body Cooperativity....pdf`
+**File:** `WaterTrimer_CAO_Weihan_Yau2026.pdf`
 **Field:** Computational chemistry / machine learning
 **Competition:** S.-T. Yau High School Science Award (Chemistry), 2026
 
